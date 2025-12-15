@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<!-- ===================== INDEX.HTML (HOME / COMPANY PAGE) ===================== -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funngro – Hire Smart Teen Talent for Your Business</title>
+  <meta name="description" content="Funngro helps companies hire skilled teens for real projects. Cost-effective, fast, and reliable teen workforce." />
+  <meta name="keywords" content="Funngro, hire teens, teen freelancers, student jobs, internships" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Funngro – Smart Teen Talent" />
+  <meta property="og:description" content="Hire trained teens for your business projects with Funngro." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#0f172a; color:#fff; }
+    header { padding:40px 20px; text-align:center; background:#020617; }
+    header h1 { font-size:32px; margin-bottom:10px; }
+    header p { font-size:18px; color:#cbd5e1; }
+    nav a { color:#22c55e; margin:0 10px; text-decoration:none; font-weight:bold; }
+    section { padding:40px 20px; max-width:1000px; margin:auto; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .card { background:#020617; padding:20px; border-radius:12px; }
+    footer { text-align:center; padding:20px; background:#020617; color:#94a3b8; }
+    .btn { display:inline-block; padding:12px 20px; background:#22c55e; color:#000; border-radius:8px; text-decoration:none; font-weight:bold; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Funngro – Hire Smart Teen Talent</h1>
+  <p>India’s trusted platform to hire trained teens for real business work</p>
+  <nav>
+    <a href="#company">Company</a>
+    <a href="teen.html">For Teens</a>
+  </nav>
+</header>
+
+<section id="company">
+  <h2>Why Companies Choose Funngro</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Skilled Teen Workforce</h3>
+      <p>Access verified and trained teens for marketing, tech, design, and operations tasks.</p>
+    </div>
+    <div class="card">
+      <h3>Cost Effective Hiring</h3>
+      <p>Reduce costs while getting quality output for short-term and long-term projects.</p>
+    </div>
+    <div class="card">
+      <h3>Fast Project Delivery</h3>
+      <p>Teens are energetic, tech-savvy, and ready to deliver results quickly.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>How Funngro Works</h2>
+  <ol>
+    <li>Post your business requirement</li>
+    <li>Get matched with trained teens</li>
+    <li>Assign tasks and track progress</li>
+    <li>Pay securely after completion</li>
+  </ol>
+  <a class="btn" href="teen.html">Explore Teen Opportunities</a>
+</section>
+
+<footer>
+  <p>© 2025 Funngro. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
+
+
+<!-- ===================== TEEN.HTML (TEEN PAGE) ===================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funngro for Teens – Earn, Learn & Grow</title>
+  <meta name="description" content="Funngro helps teens earn money, gain experience, and build skills by working on real company projects." />
+  <meta name="keywords" content="Funngro teens, teen jobs, earn money online, student freelancing" />
+
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#020617; color:#fff; }
+    header { padding:40px 20px; text-align:center; background:#0f172a; }
+    section { padding:40px 20px; max-width:1000px; margin:auto; }
+    .benefits { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .box { background:#020617; padding:20px; border-radius:12px; }
+    a { color:#22c55e; text-decoration:none; font-weight:bold; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Funngro for Teens</h1>
+  <p>Earn real money. Learn real skills. Work with real companies.</p>
+  <a href="index.html">← Back to Company Page</a>
+</header>
+
+<section>
+  <h2>Why Join Funngro?</h2>
+  <div class="benefits">
+    <div class="box">
+      <h3>Real Work Experience</h3>
+      <p>Work on live projects from startups and established companies.</p>
+    </div>
+    <div class="box">
+      <h3>Earn While You Learn</h3>
+      <p>Get paid for your skills while improving your resume.</p>
+    </div>
+    <div class="box">
+      <h3>Flexible Work</h3>
+      <p>Choose projects that match your interest and schedule.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Popular Skills on Funngro</h2>
+  <ul>
+    <li>Social Media Marketing</li>
+    <li>Graphic Designing</li>
+    <li>Content Writing</li>
+    <li>Web Development</li>
+    <li>Data & Research Tasks</li>
+  </ul>
+</section>
+
+<footer style="text-align:center; padding:20px; color:#94a3b8;">
+  <p>Start your professional journey early with Funngro</p>
+</footer>
+
+</body>
+</html>
